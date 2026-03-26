@@ -73,10 +73,10 @@ export const TECH_STACK: TechStack[] = [
     href: "https://www.docker.com/",
     categories: ["Containerization"],
   },
-  {
-    key: "claude",
-    title: "Claude AI",
-    href: "https://claude.ai/",
-    categories: ["AI"],
-  },
+  // {
+  //   key: "claude",
+  //   title: "Claude AI",
+  //   href: "https://claude.ai/",
+  //   categories: ["AI"],
+  // },
 ]

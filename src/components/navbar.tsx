@@ -14,7 +14,7 @@ import {
 import { cn } from "@/lib/utils"
 
 const NAVBAR_ITEMS = [
-  { href: "/v2", label: "Home", icon: HomeIcon },
+  { href: "/", label: "Home", icon: HomeIcon },
   { href: "#about", label: "Sobre", icon: BriefcaseBusinessIcon },
 ]
 

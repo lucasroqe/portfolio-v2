@@ -33,7 +33,7 @@ export const EXPERIENCES: Experience[] = [
     positions: [
       {
         id: "redt-analista",
-        title: "Analista de TI (Terceirizado)",
+        title: "Analista de TI",
         employmentPeriod: {
           start: "05.2022",
           end: "08.2024",

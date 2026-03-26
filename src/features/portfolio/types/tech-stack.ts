@@ -1,0 +1,15 @@
+import type { IconName } from "tech-stack-icons"
+
+/**
+ * A technology item displayed in the Tech Stack section.
+ */
+export type TechStack = {
+  /** Unique identifier used to resolve the tech-stack-icon. */
+  key: IconName
+  /** Display name of the technology. */
+  title: string
+  /** Official website URL. */
+  href: string
+  /** Category tags used for grouping/filtering. */
+  categories: string[]
+}

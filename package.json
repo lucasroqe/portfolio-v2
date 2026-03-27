@@ -1,7 +1,7 @@
 {
   "name": "portfolio",
   "version": "0.1.0",
-  "description": "My personal portfolio.",
+  "description": "Meu portfolio.",
   "homepage": "https://github.com/lucasroqe",
   "license": "MIT",
   "author": {
@@ -21,10 +21,10 @@
     "url": "git+https://github.com/lucasroqe/portfolio.git"
   },
   "scripts": {
-    "dev": "next dev -p 1408",
+    "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "preview": "next build && next start -p 1408",
+    "preview": "next build && next start",
     "lint": "eslint .",
     "lint:fix": "eslint --fix .",
     "check-types": "tsc --noEmit --pretty",

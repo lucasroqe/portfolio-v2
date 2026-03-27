@@ -2,7 +2,6 @@
 
 import { motion, type Variants } from "motion/react"
 import { useTheme } from "next-themes"
-import { useEffect, useLayoutEffect, useState } from "react"
 import StackIcon from "tech-stack-icons"
 
 import {
@@ -15,9 +14,6 @@ import { TECH_STACK } from "@/features/portfolio/data/tech-stack"
 import { SectionPanel, SectionTitle } from "./section-panel"
 import { itemVariants, listVariants, SectionWrapper } from "./section-wrapper"
 
-const useIsomorphicLayoutEffect =
-  typeof window !== "undefined" ? useLayoutEffect : useEffect
-
 function StackIconHoverable({
   name,
   title,
@@ -27,15 +23,8 @@ function StackIconHoverable({
   title: string
   href: string
 }) {
-  const [hovered, setHovered] = useState(false)
   const { resolvedTheme } = useTheme()
-  const [baseVariant, setBaseVariant] = useState<"light" | "dark">("light")
-
-  useIsomorphicLayoutEffect(() => {
-    setBaseVariant(
-      document.documentElement.classList.contains("dark") ? "light" : "dark"
-    )
-  }, [resolvedTheme])
+  const iconVariant = (resolvedTheme ?? "dark") as "light" | "dark"
 
   return (
     <Tooltip>
@@ -46,18 +35,11 @@ function StackIconHoverable({
             target="_blank"
             rel="noopener noreferrer"
             aria-label={title}
-            className="flex size-8 shrink-0 items-center justify-center transition-all duration-200"
-            style={{
-              filter: hovered
-                ? "drop-shadow(0 0 6px oklch(0.55 0.2 270 / 0.5))"
-                : "none",
-            }}
-            onMouseEnter={() => setHovered(true)}
-            onMouseLeave={() => setHovered(false)}
+            className="flex size-8 shrink-0 items-center justify-center"
           >
             <StackIcon
               name={name}
-              variant={hovered ? "light" : baseVariant}
+              variant={iconVariant}
               className="size-8"
             />
           </a>

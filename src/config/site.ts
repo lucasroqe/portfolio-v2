@@ -2,7 +2,7 @@ import { USER } from "@/features/portfolio/data/user"
 
 export const SITE_INFO = {
   name: USER.displayName,
-  url: process.env.APP_URL || "http://localhost:1408",
+  url: process.env.APP_URL,
   ogImage: USER.ogImage,
   description: USER.bio,
   keywords: USER.keywords,

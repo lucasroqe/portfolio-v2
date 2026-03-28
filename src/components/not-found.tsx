@@ -18,7 +18,7 @@ export function NotFound({ className }: { className?: string }) {
 
       <Button variant="default" asChild>
         <Link href="/">
-          Go to Home
+          Voltar ao menu
           <ArrowRightIcon />
         </Link>
       </Button>

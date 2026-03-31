@@ -39,7 +39,6 @@ const darkModeScript = String.raw`
 `
 
 export const metadata: Metadata = {
-  metadataBase: new URL(SITE_INFO.url),
   alternates: {
     canonical: "/",
   },

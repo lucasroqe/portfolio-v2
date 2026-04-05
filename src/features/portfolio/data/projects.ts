@@ -1,5 +1,4 @@
 import type { Project } from "../types/projects"
-
 export const PROJECTS: Project[] = [
   {
     id: "spendo",
@@ -8,7 +7,7 @@ export const PROJECTS: Project[] = [
     link: "https://github.com/lucasroqe/spendo",
     skills: ["Next.js", "Typescript", "SQLite", "Prisma", "TailwindCSS", "Shadcn UI", "BetterAuth"],
     description:
-      "Desenvolvido para ajudar a gerenciar gastos pessoais. Com uma interface simples e amigável, permite o acompanhamento de despesas, categorização e visualização de hábitos financeiros por meio de gráficos intuitivos.",
+      "Aplicação de gestão de gastos pessoais com categorização de despesas, acompanhamento de hábitos financeiros e visualização por gráficos intuitivos.",
     image: "/spendo.png",
   },
   {
@@ -18,7 +17,7 @@ export const PROJECTS: Project[] = [
     link: "https://github.com/storm-access-abp/qli-mate",
     skills: ["Next.js", "Prisma", "BetterAuth", "Shadcn UI", "MongoDB"],
     description:
-      "Plataforma inovadora projetada para promover a segurança e o bem-estar das comunidades ao redor do Lago de Furnas.",
+      "Plataforma de monitoramento climático para comunidades ao redor do Lago de Furnas. Integra dados de estações meteorológicas estratégicase e emite alertas de segurança em tempo real.",
     image: "/qlimate.jpg",
   },
   {
@@ -28,7 +27,7 @@ export const PROJECTS: Project[] = [
     link: "https://github.com/crewTech-ABP/NutriMe",
     skills: ["React", "Typescript", "Node.js", "Axios", "PostgreSQL", "TailwindCSS"],
     description:
-      "Gerenciamento de alimentação e nutrição, permitindo que os usuários registrem suas refeições, monitorem suas metas nutricionais e tenham acompanhamento de nutricionistas.",
+      "Plataforma de acompanhamento nutricional onde usuários registram refeições, monitoram metas e contam com suporte de nutricionistas.",
     image: "/nutrime.png",
   },
   {
@@ -37,7 +36,8 @@ export const PROJECTS: Project[] = [
     period: { start: "2024" },
     link: "https://github.com/lucasroqe/golden-hive",
     skills: ["Javascript", "HTML5", "CSS3", "PostgreSQL"],
-    description: "Sistema web didático para apresentar a metodologia ágil Scrum.",
+    description:
+      "Sistema web desenvolvido para apresentar e aplicar a metodologia ágil Scrum de forma didática e interativa.",
     image: "/golden-hive.jpg",
   },
   {
@@ -47,7 +47,7 @@ export const PROJECTS: Project[] = [
     link: "#",
     skills: ["Next.js", "Typescript", "SQLite", "Prisma", "Auth.js", "Zod", "Shadcn UI"],
     description:
-      "Formulário de autenticação com login/registro pronto para utilizar.",
+      "Template de autenticação completo com telas de login e registro, validação de formulários e pronto para uso em novos projetos.",
     image: "/auth-form.jpg",
   },
   {
@@ -57,7 +57,7 @@ export const PROJECTS: Project[] = [
     link: "https://github.com/lucasroqe/taiz",
     skills: ["Next.js", "Typescript", "TailwindCSS", "Shadcn UI"],
     description:
-      "Projeto pessoal desenvolvido com foco em produtividade e boas práticas de desenvolvimento.",
-    image: undefined,
+      "CLI para criação de projetos Next.js com autenticação já configurada, incluindo telas de login e registro prontas para uso.",
+    image: "/taiz.png",
   },
 ]

@@ -1,5 +1,4 @@
 import type { Experience } from "../types/experiences"
-
 export const EXPERIENCES: Experience[] = [
   {
     id: "sps-group",
@@ -15,11 +14,11 @@ export const EXPERIENCES: Experience[] = [
         },
         employmentType: "Tempo integral",
         icon: "code",
-        description: `- Suporte técnico a usuários do SAP B1 via FreshDesk, telefone e acesso remoto.
-- Correção, otimização e desenvolvimento de queries e transações em SQL Server e SAP HANA, com foco em dados financeiros, faturamento, contas a pagar/receber e conciliações.
+        description: `- Suporte técnico a usuários do SAP Business One via FreshDesk, telefone e acesso remoto.
+- Desenvolvimento, otimização e correção de queries e stored procedures em SQL Server e SAP HANA, com foco em dados financeiros, faturamento e contas a pagar/receber.
 - Manutenção, customização e criação de relatórios no Crystal Reports.
-- Atuação na plataforma interna, realizando ajustes e implementações em componentes que utilizam JSON e consultas SQL.`,
-        skills: ["SAP Business One", "SAP ERP", "SQL Server", "SAP HANA", "Crystal Reports", "JSON"],
+- Integração e gerenciamento de dados via SAP Service Layer através de requisições REST.`,
+        skills: ["SAP Business One", "ERP", "SQL Server", "HANA", "Crystal Reports", "REST API"],
         isExpanded: true,
       }
     ],
@@ -29,7 +28,6 @@ export const EXPERIENCES: Experience[] = [
     id: "redt",
     companyName: "RedT Telecom",
     companyLogo: "/redt.png",
-    companyWebsite: "#",
     positions: [
       {
         id: "redt-analista",
@@ -40,9 +38,9 @@ export const EXPERIENCES: Experience[] = [
         },
         employmentType: "Tempo integral",
         icon: "business",
-        description: `- Suporte técnico remoto e presencial dos equipamentos de videoconferência e telefonia na Embraer S.A
+        description: `- Suporte técnico remoto e presencial dos equipamentos de videoconferência e telefonia na Embraer S.A.
 - Conhecimentos técnicos em Windows e linha Office da Microsoft, aplicado em dispositivos de vídeo.
-- Reconhecimento por parte da Embrar por todo o apoio realizado no ramo de suporte técnico.`,
+- Reconhecimento por parte da Embraer por todo o apoio realizado no ramo de suporte técnico.`,
         skills: ["Resolução de Problemas", "Trabalho em equipe", "Windows", "Microsoft Office"],
         isExpanded: false,
       }
@@ -53,7 +51,6 @@ export const EXPERIENCES: Experience[] = [
     id: "net-jacarei",
     companyName: "Net Jacareí",
     companyLogo: "/netjacarei.png",
-    companyWebsite: "#",
     positions: [
       {
         id: "net-jacarei-n2",
@@ -64,9 +61,11 @@ export const EXPERIENCES: Experience[] = [
         },
         employmentType: "Tempo integral",
         icon: "business",
-        description: `- Suporte técnico N2;
-- Contato ativo e receptivo com clientes de link empresarial e residencial via telefone, e-mail e WhatsApp.`,
-        skills: ["Resolução de Problemas", "Suporte N2", "Atendimento ao Cliente"],
+        description: `- Suporte técnico N2 para clientes de link empresarial e residencial via telefone, e-mail e WhatsApp.
+- Configuração de ONUs (Modem) e diagnóstico de rede interna.
+- Abertura de protocolos e ordens de serviço.
+- Manutenção de planilhas e apoio às atividades de supervisão.`,
+        skills: ["Resolução de Problemas", "Suporte N2", "Atendimento ao Cliente", "Redes", "Configuração de ONU"],
         isExpanded: false,
       },
       {
@@ -78,9 +77,10 @@ export const EXPERIENCES: Experience[] = [
         },
         employmentType: "Estágio",
         icon: "business",
-        description: `- Suporte técnico N1;
-- Contato ativo e receptivo via telefone.`,
-        skills: ["Resolução de Problemas", "Suporte N1", "Atendimento Inicial"],
+        description: `- Suporte técnico N1 via telefone com atendimento ativo e receptivo.
+- Configuração de ONUs (Modem) e diagnóstico de rede interna.
+- Abertura de protocolos e ordens de serviço e manutenção de planilhas.`,
+        skills: ["Resolução de Problemas", "Suporte N1", "Atendimento ao Cliente", "Redes", "Configuração de ONU"],
         isExpanded: false,
       }
     ],

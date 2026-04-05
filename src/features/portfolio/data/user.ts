@@ -8,11 +8,11 @@ export const USER: User = {
   gender: "male",
   pronouns: "he/him",
   bio: "Desenvolvedor de Software.",
-  about: `Desenvolvedor de Software com atuação desde a modelagem do banco de dados até a interface final. Meu foco principal é no ecossistema **TypeScript**, utilizando **Next.js**, **React** e **Node.js** para entregar soluções modernas e escaláveis.
+  about: `Desenvolvedor de Software com atuação desde a modelagem do banco de dados até a interface final. Meu foco principal é no ecossistema TypeScript, utilizando Next.js, React e Node.js para entregar soluções modernas e escaláveis.
   
-No dia a dia, trabalho com integrações de **APIs**, **inteligência artificial** e **bancos de dados** (como PostgreSQL e HANA DB). Me preocupo bastante com a arquitetura e a organização do código.
+No dia a dia, trabalho com integrações de APIs e bancos de dados como SQL e HANA DB. Tenho atenção à arquitetura e à organização do código em todas as etapas do desenvolvimento..
 
-Hoje, além de atuar em projetos colaborativos, dedico meu tempo desenvolvendo ferramentas próprias. A ideia é sempre buscar formas de acelerar a criação de aplicações full-stack e tornar o processo mais produtivo.`,
+Além de projetos colaborativos, desenvolvo ferramentas próprias voltadas a produtividade e ao desenvolvimento full-stack.`,
   avatar: "/eu.jpg",
   ogImage: "/eu.jpg",
   keywords: [

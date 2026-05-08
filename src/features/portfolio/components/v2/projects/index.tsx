@@ -28,7 +28,7 @@ export function Projects() {
           viewport={{ once: true }}
         >
           {PROJECTS.slice(0, 4).map((project) => (
-            <motion.div key={project.id} variants={itemVariants as Variants}>
+            <motion.div key={project.id} variants={itemVariants as Variants} className="h-full">
               <ProjectCard project={project} />
             </motion.div>
           ))}

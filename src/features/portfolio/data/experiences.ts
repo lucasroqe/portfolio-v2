@@ -14,10 +14,12 @@ export const EXPERIENCES: Experience[] = [
         },
         employmentType: "Tempo integral",
         icon: "code",
-        description: `- Suporte técnico a usuários do SAP Business One via FreshDesk, telefone e acesso remoto.
-- Desenvolvimento, otimização e correção de queries e stored procedures em SQL Server e SAP HANA, com foco em dados financeiros, faturamento e contas a pagar/receber.
+        description: `- Suporte técnico a usuários do SAP B1 via FreshDesk, telefone e acesso remoto.
+- Correção, otimização e desenvolvimento de queries e transações em SQL Server e SAP HANA, com foco em dados financeiros, faturamento, contas a pagar/receber e conciliações.
 - Manutenção, customização e criação de relatórios no Crystal Reports.
-- Integração e gerenciamento de dados via SAP Service Layer através de requisições REST.`,
+- Atuação na plataforma interna realizando ajustes e implementações em componentes que utilizam JSON e consultas SQL, com apoio direto ao time de desenvolvimento.
+- Integração e consumo da SAP Service Layer via requisições HTTP (REST), utilizando ferramentas como Insomnia/Postman.
+- Depuração e análise de código com Visual Studio Code, contribuindo na identificação e resolução de problemas em componentes internos.`,
         skills: ["SAP Business One", "ERP", "SQL Server", "HANA", "Crystal Reports", "REST API"],
         isExpanded: true,
       }
@@ -39,8 +41,9 @@ export const EXPERIENCES: Experience[] = [
         employmentType: "Tempo integral",
         icon: "business",
         description: `- Suporte técnico remoto e presencial dos equipamentos de videoconferência e telefonia na Embraer S.A.
-- Conhecimentos técnicos em Windows e linha Office da Microsoft, aplicado em dispositivos de vídeo.
-- Reconhecimento por parte da Embraer por todo o apoio realizado no ramo de suporte técnico.`,
+- Conhecimentos técnicos em Windows e linha Office da Microsoft, aplicado em dispositivos de vídeo interno da empresa.
+- Diagnóstico, testes e resolução de chamados de suporte técnico, incidentes de segurança de rede ou ordens de serviço de instalação de software.
+- Participação de reuniões com objetivo de resoluções de problemas emergenciais.`,
         skills: ["Resolução de Problemas", "Trabalho em equipe", "Windows", "Microsoft Office"],
         isExpanded: false,
       }

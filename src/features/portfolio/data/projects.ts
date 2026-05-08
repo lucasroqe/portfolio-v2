@@ -1,24 +1,34 @@
 import type { Project } from "../types/projects"
 export const PROJECTS: Project[] = [
   {
+    id: "vesta",
+    title: "Vesta",
+    period: { start: "2026" },
+    link: "https://github.com/Steel-Hard/VESTA",
+    skills: ["React Native", "Expo", "ESP32", "MQTT", "MongoDB"],
+    description:
+      "Sistema de detecção de quedas para idosos com dispositivo vestível ESP32 conectado a um app mobile, com envio automático de alertas via SMS para familiares e cuidadores.",
+    image: "/vesta.png",
+  },
+  {
+    id: "qlimate",
+    title: "Qlimate",
+    period: { start: "2025" },
+    link: "https://github.com/storm-access-abp/qli-mate",
+    skills: ["Next.js", "Prisma", "BetterAuth", "Shadcn UI", "MongoDB"],
+    description:
+      "Plataforma de monitoramento climático para comunidades ao redor do Lago de Furnas. Integra dados de estações meteorológicas estratégicas e emite alertas de segurança em tempo real.",
+    image: "/qlimate.jpg",
+  },
+  {
     id: "spendo",
     title: "Spendo",
-    period: { start: "2025" },
+    period: { start: "2024" },
     link: "https://github.com/lucasroqe/spendo",
     skills: ["Next.js", "Typescript", "SQLite", "Prisma", "TailwindCSS", "Shadcn UI", "BetterAuth"],
     description:
       "Aplicação de gestão de gastos pessoais com categorização de despesas, acompanhamento de hábitos financeiros e visualização por gráficos intuitivos.",
     image: "/spendo.png",
-  },
-  {
-    id: "qlimate",
-    title: "Qlimate",
-    period: { start: "2024" },
-    link: "https://github.com/storm-access-abp/qli-mate",
-    skills: ["Next.js", "Prisma", "BetterAuth", "Shadcn UI", "MongoDB"],
-    description:
-      "Plataforma de monitoramento climático para comunidades ao redor do Lago de Furnas. Integra dados de estações meteorológicas estratégicase e emite alertas de segurança em tempo real.",
-    image: "/qlimate.jpg",
   },
   {
     id: "nutrime",

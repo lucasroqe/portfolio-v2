@@ -14,7 +14,7 @@ export function ProjectCard({ project }: { project: Project }) {
 
   return (
     <motion.div
-      className="flex flex-col gap-2 rounded-xl p-2 transition-colors"
+      className="flex h-full flex-col gap-2 rounded-xl p-2 transition-colors"
       whileHover={{ scale: 1.01 }}
       transition={{ duration: 0.2 }}
       style={{
@@ -26,14 +26,13 @@ export function ProjectCard({ project }: { project: Project }) {
       onMouseLeave={() => setHovered(false)}
     >
       {project.image && (
-        <div className="relative overflow-hidden rounded-xl border border-edge bg-card select-none">
+        <div className="relative h-48 overflow-hidden rounded-xl border border-edge bg-card select-none">
           <Image
             src={project.image}
             alt={project.title}
-            width={1200}
-            height={630}
+            fill
             quality={100}
-            className="w-full object-cover"
+            className="object-cover"
             unoptimized
           />
           {/* Bottom fade overlay — light mode uses from-white, dark uses from-zinc-950 */}

@@ -14,12 +14,12 @@ export const EXPERIENCES: Experience[] = [
         },
         employmentType: "Tempo integral",
         icon: "code",
-        description: `- Suporte técnico a usuários do SAP B1 via FreshDesk, telefone e acesso remoto.
-- Correção, otimização e desenvolvimento de queries e transações em SQL Server e SAP HANA, com foco em dados financeiros, faturamento, contas a pagar/receber e conciliações.
-- Manutenção, customização e criação de relatórios no Crystal Reports.
-- Atuação na plataforma interna realizando ajustes e implementações em componentes que utilizam JSON e consultas SQL, com apoio direto ao time de desenvolvimento.
-- Integração e consumo da SAP Service Layer via requisições HTTP (REST), utilizando ferramentas como Insomnia/Postman.
-- Depuração e análise de código com Visual Studio Code, contribuindo na identificação e resolução de problemas em componentes internos.`,
+        description: `- Atuação no diagnóstico e resolução de incidentes de software no ecossistema SAP B1.
+- Correção, otimização e desenvolvimento de consultas e procedures em SQL Server e SAP HANA, com foco em dados financeiros, faturamento, contas a pagar/receber e conciliações.
+- Depuração e análise de código em C# (Add-ons SAP B1) e JavaScript (integrações), contribuindo na identificação e resolução de problemas em componentes internos.
+- Atuação em plataforma interna, realizando ajustes e implementações em componentes que utilizam JSON e consultas SQL.
+- Integração e consumo da SAP Service Layer via requisições HTTP (REST) para automação de processos e comunicação entre sistemas corporativos.
+- Manutenção, customização e criação de relatórios no Crystal Reports.`,
         skills: ["SAP Business One", "ERP", "SQL Server", "HANA", "Crystal Reports", "REST API"],
         isExpanded: true,
       }

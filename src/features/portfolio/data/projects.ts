@@ -1,6 +1,26 @@
 import type { Project } from "../types/projects"
 export const PROJECTS: Project[] = [
   {
+    id: "procon-chat",
+    title: "ProconChat",
+    period: { start: "2026" },
+    link: "https://github.com/Steel-Hard/ProconChat_Jacarei",
+    skills: ["React", "TypeScript", "Node.js", "PostgreSQL", "Docker", "Ollama"],
+    description:
+      "Chatbot para orientação ao consumidor via WhatsApp com painel web para gestão e agendamento de atendimentos presenciais no Procon de Jacareí, utilizando fluxos decisórios e apoio de LLM local.",
+    image: "/procon-chat.jpg",
+  },
+  {
+    id: "kicker-iq",
+    title: "Kicker IQ",
+    period: { start: "2026" },
+    link: "https://github.com/Steel-Hard/Kicker_IQ",
+    skills: ["Next.js", "TypeScript", "Recharts", "Tailwind CSS", "Machine Learning"],
+    description:
+      "Sistema inteligente para monitoramento e análise do desempenho físico de atletas de futebol, transformando dados históricos em informações para apoiar decisões técnicas e táticas.",
+    image: "/kicker-iq-app.jpg",
+  },
+  {
     id: "vesta",
     title: "Vesta",
     period: { start: "2026" },
